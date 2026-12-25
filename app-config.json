@@ -10,7 +10,7 @@
     "enabled": true,
     "maxShows": 2,
     "gapHours": 24,
-    "forceId": ""
+    "forceId": "1"
   },
   "notices": [
     {
