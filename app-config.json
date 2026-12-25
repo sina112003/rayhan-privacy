@@ -1,0 +1,43 @@
+{
+  "enabled": true,
+  "rate": {
+    "enabled": true,
+    "maxShows": 2,
+    "gapHours": 24,
+    "forceId": ""
+  },
+  "facebook": {
+    "enabled": true,
+    "maxShows": 2,
+    "gapHours": 24,
+    "forceId": ""
+  },
+  "notices": [
+    {
+      "id": "example-1",
+      "enabled": false,
+      "platform": "all",
+      "startAt": "",
+      "endAt": "",
+      "maxShows": 1,
+      "gapHours": 24,
+      "title": {
+        "ar": "عنوان الإشعار",
+        "en": "Notice title"
+      },
+      "body": {
+        "ar": "نص الإشعار هنا.",
+        "en": "Notice text here."
+      },
+      "buttonText": {
+        "ar": "اعرف أكثر",
+        "en": "Learn more"
+      },
+      "buttonUrl": "https://rayhan.stream",
+      "closeText": {
+        "ar": "إغلاق",
+        "en": "Close"
+      }
+    }
+  ]
+}
