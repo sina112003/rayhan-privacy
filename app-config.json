@@ -432,11 +432,11 @@
       "icon": "bell",
       "maxShows": 1,
       "title": {
-        "ar": "عنوان الإشعار",
+        "ar": " لاضافة عنوان ",
         "en": "Notice title"
       },
       "body": {
-        "ar": "اكتب هنا نص الإشعار.",
+        "ar": "لاضافة نص ",
         "en": "Write the notice text here."
       }
     }
