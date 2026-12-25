@@ -1,5 +1,6 @@
 {
   "enabled": true,
+  "hijriOffset": 0,
   "rate": {
     "enabled": true,
     "maxShows": 2,
@@ -10,33 +11,432 @@
     "enabled": true,
     "maxShows": 2,
     "gapHours": 24,
-    "forceId": "1"
+    "forceId": ""
   },
   "notices": [
     {
-      "id": "example-1",
-      "enabled": false,
-      "platform": "all",
-      "startAt": "",
-      "endAt": "",
+      "id": "pre-ramadan",
+      "v": 1,
+      "enabled": true,
+      "icon": "calendar",
       "maxShows": 1,
-      "gapHours": 24,
+      "hijri": {
+        "month": 8,
+        "dayFrom": 15,
+        "dayTo": 30
+      },
+      "title": {
+        "ar": "اقترب رمضان",
+        "en": "Ramadan is near",
+        "ur": "رمضان قریب ہے",
+        "fr": "Ramadan approche",
+        "tr": "Ramazan yaklaşıyor",
+        "id": "Ramadan sudah dekat",
+        "zh": "斋月临近",
+        "ha": "Ramadan ya kusanto",
+        "de": "Der Ramadan naht",
+        "ru": "Приближается Рамадан",
+        "bn": "রমজান ঘনিয়ে আসছে",
+        "hi": "रमज़ान क़रीब है"
+      },
+      "body": {
+        "ar": "نسأل الله أن يبلّغنا رمضان. هيّئ قلبك بخطوة بسيطة: اختر ختمة تناسب وقتك، وابدأ من الآن على مهل.",
+        "en": "May Allah let us reach Ramadan. Prepare your heart with one simple step: choose a khatma that fits your day, and begin gently from today.",
+        "ur": "اللہ ہمیں رمضان نصیب فرمائے۔ ایک آسان قدم سے دل کو تیار کریں: اپنے وقت کے مطابق ختمِ قرآن کا منصوبہ چنیں اور آج سے نرمی سے شروع کریں۔",
+        "fr": "Qu'Allah nous fasse atteindre Ramadan. Préparez votre cœur par un pas simple : choisissez une khatma adaptée à votre journée et commencez doucement dès aujourd'hui.",
+        "tr": "Allah bizi Ramazan'a ulaştırsın. Kalbinizi basit bir adımla hazırlayın: gününüze uygun bir hatim seçin ve bugünden yavaş yavaş başlayın.",
+        "id": "Semoga Allah mempertemukan kita dengan Ramadan. Siapkan hati dengan satu langkah sederhana: pilih khatam yang sesuai waktu Anda dan mulailah perlahan dari hari ini.",
+        "zh": "愿真主让我们迎来斋月。以简单的一步准备内心：选择适合你日程的通读计划，从今天开始，缓缓而行。",
+        "ha": "Allah Ya sa mu kai Ramadan. Ka shirya zuciyarka da mataki mai sauƙi: zaɓi saukar Alƙur’ani da ta dace da lokacinka, ka fara a hankali daga yau.",
+        "de": "Möge Allah uns den Ramadan erreichen lassen. Bereiten Sie Ihr Herz mit einem einfachen Schritt vor: Wählen Sie eine Khatma, die zu Ihrem Alltag passt, und beginnen Sie heute in Ruhe.",
+        "ru": "Пусть Аллах дарует нам встретить Рамадан. Подготовьте сердце простым шагом: выберите хатм, подходящий вашему дню, и начните спокойно уже сегодня.",
+        "bn": "আল্লাহ আমাদের রমজান পর্যন্ত পৌঁছান। একটি সহজ পদক্ষেপে হৃদয় প্রস্তুত করুন: আপনার সময়ের উপযোগী খতম বেছে নিন এবং আজ থেকে ধীরে শুরু করুন।",
+        "hi": "अल्लाह हमें रमज़ान तक पहुँचाए। एक सरल क़दम से दिल को तैयार करें: अपने समय के अनुसार ख़त्म-ए-क़ुरआन की योजना चुनें और आज से धीरे-धीरे शुरू करें।"
+      }
+    },
+    {
+      "id": "ramadan-start",
+      "v": 1,
+      "enabled": true,
+      "icon": "moon",
+      "maxShows": 1,
+      "hijri": {
+        "month": 9,
+        "dayFrom": 1,
+        "dayTo": 3
+      },
+      "title": {
+        "ar": "رمضان مبارك",
+        "en": "Ramadan Mubarak",
+        "ur": "رمضان مبارک",
+        "fr": "Ramadan Moubarak",
+        "tr": "Ramazanınız mübarek olsun",
+        "id": "Ramadan Mubarak",
+        "zh": "斋月吉祥",
+        "ha": "Ramadan Mubarak",
+        "de": "Ramadan Mubarak",
+        "ru": "Благословенного Рамадана",
+        "bn": "রমজান মোবারক",
+        "hi": "रमज़ान मुबारक"
+      },
+      "body": {
+        "ar": "أعاده الله عليك بالخير والبركات. اجعل لك وردًا هادئًا كل يوم، ولْيكن القرآن أنيسك في هذا الشهر.",
+        "en": "May this month bring you goodness and blessing. Keep a calm daily portion, and let the Quran be your companion.",
+        "ur": "یہ مہینہ آپ کے لیے خیر و برکت لائے۔ روزانہ ایک پرسکون معمول رکھیں اور قرآن کو اپنا ساتھی بنائیں۔",
+        "fr": "Que ce mois vous apporte bien et bénédiction. Gardez une lecture quotidienne paisible et faites du Coran votre compagnon.",
+        "tr": "Bu ay size hayır ve bereket getirsin. Her gün sakin bir vird edinin ve Kur'an yol arkadaşınız olsun.",
+        "id": "Semoga bulan ini membawa kebaikan dan keberkahan. Jaga wirid harian yang tenang, dan jadikan Al-Qur'an teman Anda.",
+        "zh": "愿这个月为你带来美好与吉庆。每天保持一份平静的诵读，让古兰经成为你的陪伴。",
+        "ha": "Allah Ya sa wannan wata ya zo maka da alheri da albarka. Ka riƙe wuridi mai natsuwa kowace rana, Alƙur’ani ya zama abokinka.",
+        "de": "Möge dieser Monat Ihnen Gutes und Segen bringen. Halten Sie einen ruhigen täglichen Teil ein und lassen Sie den Koran Ihr Begleiter sein.",
+        "ru": "Пусть этот месяц принесёт вам добро и благословение. Читайте понемногу каждый день, и пусть Коран будет вашим спутником.",
+        "bn": "এই মাস আপনার জন্য কল্যাণ ও বরকত বয়ে আনুক। প্রতিদিন শান্তভাবে কিছু অংশ শুনুন, কুরআন হোক আপনার সঙ্গী।",
+        "hi": "यह महीना आपके लिए ख़ैर और बरकत लाए। रोज़ एक शांत वज़ीफ़ा रखें और क़ुरआन को अपना साथी बनाएँ।"
+      }
+    },
+    {
+      "id": "last-ten-nights",
+      "v": 1,
+      "enabled": true,
+      "icon": "star",
+      "maxShows": 1,
+      "hijri": {
+        "month": 9,
+        "dayFrom": 21,
+        "dayTo": 29
+      },
+      "title": {
+        "ar": "العشر الأواخر",
+        "en": "The last ten nights",
+        "ur": "آخری دس راتیں",
+        "fr": "Les dix dernières nuits",
+        "tr": "Son on gece",
+        "id": "Sepuluh malam terakhir",
+        "zh": "最后十夜",
+        "ha": "Dararen ƙarshe goma",
+        "de": "Die letzten zehn Nächte",
+        "ru": "Последние десять ночей",
+        "bn": "শেষ দশ রাত",
+        "hi": "आख़िरी दस रातें"
+      },
+      "body": {
+        "ar": "هذه ليالٍ يُرجى فيها ليلة القدر. أكثر من الدعاء، ومنه: «اللهم إنك عفوٌّ تحب العفو فاعفُ عني».",
+        "en": "These are the nights in which Laylat al-Qadr is sought. Make plenty of dua, including: “O Allah, You are Forgiving and love forgiveness, so forgive me.”",
+        "ur": "ان راتوں میں شبِ قدر کی تلاش کی جاتی ہے۔ دعا کی کثرت کریں، اور یہ دعا پڑھیں: «اللّٰہُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي»۔",
+        "fr": "Ce sont les nuits où l'on recherche Laylat al-Qadr. Multipliez les invocations, notamment : « Ô Allah, Tu es Pardonneur et Tu aimes le pardon, pardonne-moi. »",
+        "tr": "Kadir Gecesi'nin arandığı geceler bunlardır. Çokça dua edin: «Allah'ım, sen affedicisin, affı seversin; beni affet.»",
+        "id": "Inilah malam-malam yang dinanti Lailatul Qadar. Perbanyak doa, di antaranya: “Ya Allah, Engkau Maha Pemaaf dan menyukai maaf, maka maafkanlah aku.”",
+        "zh": "这是寻求盖德尔夜的夜晚。多多祈祷，其中包括：“主啊，你是宽恕者，喜爱宽恕，求你宽恕我。”",
+        "ha": "Waɗannan darare ne da ake neman Daren Lailatul Ƙadari a cikinsu. Ka yawaita addu’a, daga ciki: “Ya Allah, Kai Mai gafara ne, Kana son gafara, don haka ka yafe mini.”",
+        "de": "In diesen Nächten wird Laylat al-Qadr gesucht. Bitten Sie viel, darunter: „O Allah, Du bist Vergebend und liebst die Vergebung, so vergib mir.“",
+        "ru": "В эти ночи ищут Ночь могущества. Больше обращайтесь с мольбой, в том числе: «О Аллах, Ты Прощающий и любишь прощать, так прости меня».",
+        "bn": "এই রাতগুলোতে লাইলাতুল কদর খোঁজা হয়। বেশি করে দোয়া করুন, তার মধ্যে: “হে আল্লাহ, আপনি ক্ষমাশীল, ক্ষমা ভালোবাসেন, তাই আমাকে ক্ষমা করুন।”",
+        "hi": "इन रातों में शबे-क़द्र तलाश की जाती है। ख़ूब दुआ करें, उनमें यह भी: “ऐ अल्लाह, तू माफ़ करने वाला है और माफ़ी को पसंद करता है, तो मुझे माफ़ कर दे।”"
+      }
+    },
+    {
+      "id": "eid-fitr",
+      "v": 1,
+      "enabled": true,
+      "icon": "gift",
+      "maxShows": 1,
+      "hijri": {
+        "month": 10,
+        "dayFrom": 1,
+        "dayTo": 3
+      },
+      "title": {
+        "ar": "عيدكم مبارك",
+        "en": "Eid Mubarak",
+        "ur": "عید مبارک",
+        "fr": "Aïd Moubarak",
+        "tr": "Bayramınız mübarek olsun",
+        "id": "Selamat Idulfitri",
+        "zh": "开斋节快乐",
+        "ha": "Barka da Sallah",
+        "de": "Eid Mubarak",
+        "ru": "Ид Мубарак",
+        "bn": "ঈদ মোবারক",
+        "hi": "ईद मुबारक"
+      },
+      "body": {
+        "ar": "تقبّل الله منا ومنكم صالح الأعمال. كل عام وأنتم بخير، وقلوبكم عامرة بالسكينة والفرح.",
+        "en": "May Allah accept our good deeds and yours. Wishing you peace and joy in your heart.",
+        "ur": "اللہ ہم سب کے نیک اعمال قبول فرمائے۔ آپ کے دل سکون اور خوشی سے آباد رہیں۔",
+        "fr": "Qu'Allah accepte nos bonnes œuvres et les vôtres. Que la sérénité et la joie remplissent votre cœur.",
+        "tr": "Allah amellerimizi ve sizin amellerinizi kabul etsin. Gönlünüz huzur ve sevinçle dolsun.",
+        "id": "Taqabbalallahu minna wa minkum. Semoga hati Anda dipenuhi ketenangan dan kebahagiaan.",
+        "zh": "愿真主接受我们和你们的善功。愿你的心充满平安与喜悦。",
+        "ha": "Allah Ya karɓi ayyukanmu na alheri da naku. Allah Ya cika zuciyarka da natsuwa da farin ciki.",
+        "de": "Möge Allah unsere und Ihre guten Taten annehmen. Möge Ihr Herz von Ruhe und Freude erfüllt sein.",
+        "ru": "Пусть Аллах примет наши и ваши благие деяния. Пусть ваше сердце наполнится покоем и радостью.",
+        "bn": "আল্লাহ আমাদের ও আপনাদের নেক আমল কবুল করুন। আপনার হৃদয় প্রশান্তি ও আনন্দে ভরে উঠুক।",
+        "hi": "अल्लाह हमारे और आपके नेक अमल क़ुबूल करे। आपका दिल सुकून और ख़ुशी से भरा रहे।"
+      }
+    },
+    {
+      "id": "dhul-hijjah-ten",
+      "v": 1,
+      "enabled": true,
+      "icon": "calendar",
+      "maxShows": 1,
+      "hijri": {
+        "month": 12,
+        "dayFrom": 1,
+        "dayTo": 8
+      },
+      "title": {
+        "ar": "العشر من ذي الحجة",
+        "en": "The ten days of Dhul Hijjah",
+        "ur": "ذوالحجہ کے پہلے دس دن",
+        "fr": "Les dix jours de Dhul Hijja",
+        "tr": "Zilhicce'nin ilk on günü",
+        "id": "Sepuluh hari Dzulhijjah",
+        "zh": "杜尔黑哲月头十天",
+        "ha": "Kwanaki goma na Zulhijja",
+        "de": "Die ersten zehn Tage von Dhul-Hiddscha",
+        "ru": "Десять дней Зуль-хиджжа",
+        "bn": "জিলহজের প্রথম দশ দিন",
+        "hi": "ज़ुल-हिज्जा के पहले दस दिन"
+      },
+      "body": {
+        "ar": "جاء في الحديث أن العمل الصالح في هذه الأيام أحب إلى الله من غيرها. أكثر من الذكر والتلاوة والصدقة.",
+        "en": "It is reported that good deeds in these days are most beloved to Allah. Increase your remembrance, recitation and charity.",
+        "ur": "حدیث میں آیا ہے کہ ان دنوں کا نیک عمل اللہ کو سب سے زیادہ محبوب ہے۔ ذکر، تلاوت اور صدقہ بڑھائیں۔",
+        "fr": "Il est rapporté que les bonnes œuvres de ces jours sont les plus aimées d'Allah. Multipliez dhikr, récitation et aumône.",
+        "tr": "Hadiste bildirildiğine göre bu günlerdeki salih amel Allah'a en sevimli olanlardandır. Zikri, tilaveti ve sadakayı artırın.",
+        "id": "Disebutkan dalam hadis bahwa amal saleh pada hari-hari ini paling dicintai Allah. Perbanyak zikir, bacaan Al-Qur'an, dan sedekah.",
+        "zh": "圣训提到，这些日子里的善功最受真主喜爱。多多赞念、诵读与施舍。",
+        "ha": "An ruwaito a hadisi cewa aiki nagari a cikin waɗannan kwanaki shi ne mafi soyuwa ga Allah. Ka yawaita zikiri, karatu da sadaka.",
+        "de": "Im Hadith wird überliefert, dass gute Taten in diesen Tagen Allah am liebsten sind. Vermehren Sie Gedenken, Rezitation und Spenden.",
+        "ru": "В хадисе сказано, что благие дела в эти дни наиболее любимы Аллахом. Больше поминайте Аллаха, читайте Коран и творите милостыню.",
+        "bn": "হাদিসে এসেছে, এই দিনগুলোর নেক আমল আল্লাহর কাছে সবচেয়ে প্রিয়। বেশি করে জিকির, তিলাওয়াত ও দান করুন।",
+        "hi": "हदीस में आया है कि इन दिनों के नेक अमल अल्लाह को सबसे ज़्यादा पसंद हैं। ज़िक्र, तिलावत और सदक़ा बढ़ाएँ।"
+      }
+    },
+    {
+      "id": "arafah",
+      "v": 1,
+      "enabled": true,
+      "icon": "heart",
+      "maxShows": 1,
+      "hijri": {
+        "month": 12,
+        "dayFrom": 9,
+        "dayTo": 9
+      },
+      "title": {
+        "ar": "يوم عرفة",
+        "en": "The Day of Arafah",
+        "ur": "یومِ عرفہ",
+        "fr": "Le jour d'Arafat",
+        "tr": "Arefe günü",
+        "id": "Hari Arafah",
+        "zh": "阿拉法特日",
+        "ha": "Ranar Arfa",
+        "de": "Der Tag von Arafat",
+        "ru": "День Арафа",
+        "bn": "আরাফার দিন",
+        "hi": "अरफ़ा का दिन"
+      },
+      "body": {
+        "ar": "يوم عظيم تُرجى فيه المغفرة والعتق. يُستحب صيامه لغير الحاج، وأكثر فيه من الدعاء والذكر.",
+        "en": "A great day in which forgiveness is sought. Fasting is recommended for those not on pilgrimage. Make plenty of dua and remembrance.",
+        "ur": "ایک عظیم دن جس میں مغفرت کی امید کی جاتی ہے۔ حاجی کے علاوہ دوسروں کے لیے اس کا روزہ مستحب ہے۔ دعا اور ذکر کی کثرت کریں۔",
+        "fr": "Un grand jour où l'on espère le pardon. Le jeûne est recommandé pour qui n'est pas en pèlerinage. Multipliez invocations et dhikr.",
+        "tr": "Mağfiretin umulduğu büyük bir gün. Hacda olmayanlar için orucu müstehaptır. Çokça dua ve zikir yapın.",
+        "id": "Hari agung yang diharapkan ampunan di dalamnya. Berpuasa dianjurkan bagi yang tidak sedang berhaji. Perbanyak doa dan zikir.",
+        "zh": "这是祈求宽恕的重要一天。非朝觐者建议封斋。多做祈祷与赞念。",
+        "ha": "Rana ce mai girma da ake neman gafara a cikinta. Ana son azumi ga wanda ba ya aikin Hajji. Ka yawaita addu’a da zikiri.",
+        "de": "Ein großer Tag, an dem man auf Vergebung hofft. Das Fasten wird empfohlen, wenn man nicht auf der Pilgerfahrt ist. Bitten und gedenken Sie viel.",
+        "ru": "Великий день, в который надеются на прощение. Тем, кто не в хаджже, желателен пост. Больше молитесь и поминайте Аллаха.",
+        "bn": "মহান এক দিন, যেদিন ক্ষমার আশা করা হয়। যারা হজে নেই তাদের জন্য রোজা রাখা মুস্তাহাব। বেশি করে দোয়া ও জিকির করুন।",
+        "hi": "एक महान दिन जिसमें मग़फ़िरत की उम्मीद की जाती है। जो हज में नहीं हैं उनके लिए रोज़ा मुस्तहब है। दुआ और ज़िक्र ख़ूब करें।"
+      }
+    },
+    {
+      "id": "eid-adha",
+      "v": 1,
+      "enabled": true,
+      "icon": "gift",
+      "maxShows": 1,
+      "hijri": {
+        "month": 12,
+        "dayFrom": 10,
+        "dayTo": 12
+      },
+      "title": {
+        "ar": "عيد الأضحى المبارك",
+        "en": "Eid al-Adha Mubarak",
+        "ur": "عیدالاضحیٰ مبارک",
+        "fr": "Aïd al-Adha Moubarak",
+        "tr": "Kurban Bayramınız mübarek olsun",
+        "id": "Selamat Idul Adha",
+        "zh": "宰牲节快乐",
+        "ha": "Barka da Babbar Sallah",
+        "de": "Opferfest Mubarak",
+        "ru": "Курбан-байрам мубарак",
+        "bn": "ঈদুল আজহা মোবারক",
+        "hi": "ईद-उल-अज़हा मुबारक"
+      },
+      "body": {
+        "ar": "تقبّل الله طاعاتكم وضحاياكم. عيدكم سعيد، وكل عام وأنتم إلى الله أقرب.",
+        "en": "May Allah accept your worship and sacrifice. Wishing you a joyful Eid, and every year closer to Allah.",
+        "ur": "اللہ آپ کی عبادات اور قربانیاں قبول فرمائے۔ آپ کی عید خوشیوں بھری ہو، اور ہر سال اللہ سے قریب تر رہیں۔",
+        "fr": "Qu'Allah accepte vos adorations et vos sacrifices. Belle fête, et que chaque année vous rapproche d'Allah.",
+        "tr": "Allah ibadetlerinizi ve kurbanlarınızı kabul etsin. Bayramınız neşeli geçsin, her yıl Allah'a daha yakın olun.",
+        "id": "Semoga Allah menerima ibadah dan kurban Anda. Selamat berhari raya, dan semoga setiap tahun semakin dekat kepada Allah.",
+        "zh": "愿真主接受你的敬拜与宰牲。祝你节日快乐，愿每一年都更接近真主。",
+        "ha": "Allah Ya karɓi ibadarku da layyarku. Sallah lafiya, kuma kowace shekara ku ƙara kusantar Allah.",
+        "de": "Möge Allah Ihre Anbetung und Ihr Opfer annehmen. Ein frohes Fest, und jedes Jahr Allah ein Stück näher.",
+        "ru": "Пусть Аллах примет ваши поклонения и жертвоприношения. Радостного праздника и пусть каждый год приближает вас к Аллаху.",
+        "bn": "আল্লাহ আপনার ইবাদত ও কুরবানি কবুল করুন। আনন্দময় ঈদ কাটুক, প্রতি বছর আল্লাহর আরও কাছে থাকুন।",
+        "hi": "अल्लाह आपकी इबादत और क़ुर्बानी क़ुबूल करे। आपकी ईद ख़ुशियों भरी हो, और हर साल आप अल्लाह के और क़रीब हों।"
+      }
+    },
+    {
+      "id": "hijri-new-year",
+      "v": 1,
+      "enabled": true,
+      "icon": "calendar",
+      "maxShows": 1,
+      "hijri": {
+        "month": 1,
+        "dayFrom": 1,
+        "dayTo": 2
+      },
+      "title": {
+        "ar": "عامٌ هجري جديد",
+        "en": "A new Hijri year",
+        "ur": "نیا ہجری سال",
+        "fr": "Nouvelle année hégirienne",
+        "tr": "Yeni hicri yıl",
+        "id": "Tahun baru Hijriah",
+        "zh": "伊斯兰新年",
+        "ha": "Sabuwar shekarar Hijira",
+        "de": "Neues Hidschra-Jahr",
+        "ru": "Новый год по хиджре",
+        "bn": "নতুন হিজরি বছর",
+        "hi": "नया हिजरी साल"
+      },
+      "body": {
+        "ar": "نسأل الله أن يجعله عام خير وبركة وسكينة. ابدأه بعزم هادئ على صحبة القرآن.",
+        "en": "May Allah make it a year of goodness, blessing and peace. Begin it with a calm resolve to stay close to the Quran.",
+        "ur": "اللہ اسے خیر، برکت اور سکون کا سال بنائے۔ قرآن کی رفاقت کے پرسکون عزم کے ساتھ آغاز کریں۔",
+        "fr": "Qu'Allah en fasse une année de bien, de bénédiction et de paix. Commencez-la avec la résolution paisible de rester proche du Coran.",
+        "tr": "Allah hayırlı, bereketli ve huzurlu bir yıl nasip etsin. Kur'an'la birlikte olma sakin kararıyla başlayın.",
+        "id": "Semoga Allah menjadikannya tahun yang penuh kebaikan, keberkahan, dan ketenangan. Mulailah dengan tekad tenang untuk dekat dengan Al-Qur'an.",
+        "zh": "愿真主使这一年充满美好、吉庆与平安。以平静的决心开始，与古兰经相伴。",
+        "ha": "Allah Ya sa ta zama shekarar alheri, albarka da natsuwa. Ka fara ta da niyya mai natsuwa ta kasancewa tare da Alƙur’ani.",
+        "de": "Möge Allah es zu einem Jahr des Guten, des Segens und des Friedens machen. Beginnen Sie es mit dem ruhigen Vorsatz, dem Koran nah zu bleiben.",
+        "ru": "Пусть Аллах сделает его годом добра, благодати и покоя. Начните его со спокойного намерения быть рядом с Кораном.",
+        "bn": "আল্লাহ একে কল্যাণ, বরকত ও প্রশান্তির বছর করুন। কুরআনের সঙ্গে থাকার শান্ত সংকল্প নিয়ে শুরু করুন।",
+        "hi": "अल्लाह इसे ख़ैर, बरकत और सुकून का साल बनाए। क़ुरआन के साथ रहने के शांत संकल्प से शुरू करें।"
+      }
+    },
+    {
+      "id": "ashura",
+      "v": 1,
+      "enabled": true,
+      "icon": "book",
+      "maxShows": 1,
+      "hijri": {
+        "month": 1,
+        "dayFrom": 9,
+        "dayTo": 10
+      },
+      "title": {
+        "ar": "يوم عاشوراء",
+        "en": "Day of Ashura",
+        "ur": "یومِ عاشوراء",
+        "fr": "Le jour d'Achoura",
+        "tr": "Aşure günü",
+        "id": "Hari Asyura",
+        "zh": "阿舒拉日",
+        "ha": "Ranar Ashura",
+        "de": "Der Aschura-Tag",
+        "ru": "День Ашура",
+        "bn": "আশুরার দিন",
+        "hi": "आशूरा का दिन"
+      },
+      "body": {
+        "ar": "من الأيام التي يُستحب صيامها، ويُستحب ضمّ يوم قبله أو بعده. أكثر فيه من الذكر والقرآن.",
+        "en": "A day on which fasting is recommended, ideally with a day before or after it. Increase remembrance and Quran.",
+        "ur": "ان دنوں میں سے ہے جن کا روزہ مستحب ہے، اور بہتر ہے کہ اس سے ایک دن پہلے یا بعد کا روزہ بھی رکھا جائے۔ ذکر اور قرآن زیادہ کریں۔",
+        "fr": "Un jour où le jeûne est recommandé, de préférence avec un jour avant ou après. Multipliez dhikr et Coran.",
+        "tr": "Orucu müstehap olan günlerdendir; öncesinden veya sonrasından bir gün eklenmesi tavsiye edilir. Zikir ve Kur'an'ı artırın.",
+        "id": "Hari yang dianjurkan berpuasa, sebaiknya disertai satu hari sebelum atau sesudahnya. Perbanyak zikir dan Al-Qur'an.",
+        "zh": "这是建议封斋的日子，最好再加封前一天或后一天。多多赞念与诵读古兰经。",
+        "ha": "Rana ce da ake son azumi a cikinta, kuma ana son a haɗa da ranar da ta gabace ta ko ta biyo ta. Ka yawaita zikiri da Alƙur’ani.",
+        "de": "Ein Tag, an dem das Fasten empfohlen ist, am besten mit einem Tag davor oder danach. Vermehren Sie Gedenken und Koran.",
+        "ru": "День, в который желателен пост, лучше вместе с днём до или после. Больше поминайте Аллаха и читайте Коран.",
+        "bn": "এটি রোজা রাখা মুস্তাহাব এমন দিন, এর আগে বা পরে একদিন যুক্ত করা উত্তম। বেশি করে জিকির ও কুরআন পাঠ করুন।",
+        "hi": "यह उन दिनों में है जिनका रोज़ा मुस्तहब है, और बेहतर है कि इससे एक दिन पहले या बाद का रोज़ा भी रखा जाए। ज़िक्र और क़ुरआन बढ़ाएँ।"
+      }
+    },
+    {
+      "id": "support-rayhan",
+      "v": 1,
+      "enabled": false,
+      "icon": "mail",
+      "maxShows": 1,
+      "title": {
+        "ar": "رعاية الأثر والإسهام في ريحان",
+        "en": "Support Rayhan's lasting impact",
+        "ur": "ریحان کے دیرپا اثر میں شراکت",
+        "fr": "Soutenir l'impact durable de Rayhan",
+        "tr": "Rayhan'ın kalıcı etkisine destek",
+        "id": "Dukung keberlanjutan Rayhan",
+        "zh": "支持 Rayhan 的长久影响",
+        "ha": "Tallafa wa dorewar Rayhan",
+        "de": "Rayhans bleibende Wirkung unterstützen",
+        "ru": "Поддержать долгую жизнь Rayhan",
+        "bn": "Rayhan-এর স্থায়ী প্রভাবে অংশ নিন",
+        "hi": "Rayhan के स्थायी असर में सहयोग"
+      },
+      "body": {
+        "ar": "ريحان مجاني وبلا إعلانات، ويستمر بدعمكم وملاحظاتكم. إن رغبتم في الإسهام في رعاية الأثر واستمراريته، أو كانت لديكم فكرة تفيد، فراسلونا على: contact@rayhan.stream",
+        "en": "Rayhan is free and ad-free, and it continues through your support and feedback. If you would like to contribute to its care and continuity, or have an idea that helps, write to us at contact@rayhan.stream",
+        "ur": "ریحان مفت اور اشتہارات کے بغیر ہے، اور آپ کے تعاون اور مشوروں سے جاری رہتا ہے۔ اگر آپ اس کی دیکھ بھال اور تسلسل میں حصہ ڈالنا چاہیں، یا کوئی مفید خیال ہو، تو ہمیں لکھیں: contact@rayhan.stream",
+        "fr": "Rayhan est gratuit et sans publicité, et il continue grâce à votre soutien et vos retours. Si vous souhaitez contribuer à son entretien et à sa continuité, ou avez une idée utile, écrivez-nous : contact@rayhan.stream",
+        "tr": "Rayhan ücretsizdir ve reklamsızdır; desteğiniz ve geri bildirimlerinizle sürer. Bakımına ve devamlılığına katkıda bulunmak isterseniz ya da faydalı bir fikriniz varsa bize yazın: contact@rayhan.stream",
+        "id": "Rayhan gratis dan bebas iklan, dan terus berjalan berkat dukungan dan masukan Anda. Jika Anda ingin ikut menjaga dan melanjutkannya, atau punya ide bermanfaat, tulis kepada kami: contact@rayhan.stream",
+        "zh": "Rayhan 免费且无广告，靠大家的支持与反馈持续前行。如果你愿意参与它的维护与延续，或有好的想法，欢迎来信：contact@rayhan.stream",
+        "ha": "Rayhan kyauta ne kuma ba shi da talla, yana ci gaba ne da taimakonku da shawarwarinku. Idan kuna son ba da gudummawa ga kula da dorewarsa, ko kuna da shawara mai amfani, ku rubuta mana: contact@rayhan.stream",
+        "de": "Rayhan ist kostenlos und werbefrei und besteht dank Ihrer Unterstützung und Rückmeldungen. Wenn Sie zu seiner Pflege und seinem Fortbestehen beitragen möchten oder eine hilfreiche Idee haben, schreiben Sie uns: contact@rayhan.stream",
+        "ru": "Rayhan бесплатен и без рекламы, и продолжает жить благодаря вашей поддержке и отзывам. Если вы хотите помочь его развитию и продолжению или у вас есть полезная идея, напишите нам: contact@rayhan.stream",
+        "bn": "Rayhan বিনামূল্যে ও বিজ্ঞাপনমুক্ত, আর আপনাদের সহযোগিতা ও মতামতেই এটি চলমান। এর যত্ন ও ধারাবাহিকতায় অংশ নিতে চাইলে বা কোনো উপকারী ধারণা থাকলে আমাদের লিখুন: contact@rayhan.stream",
+        "hi": "Rayhan मुफ़्त और विज्ञापन-रहित है, और आपके सहयोग व सुझावों से चलता है। अगर आप इसकी देखभाल और निरंतरता में योगदान देना चाहें, या कोई उपयोगी विचार हो, तो हमें लिखें: contact@rayhan.stream"
+      },
+      "buttonText": {
+        "ar": "راسلنا",
+        "en": "Contact us",
+        "ur": "ہم سے رابطہ کریں",
+        "fr": "Nous écrire",
+        "tr": "Bize yazın",
+        "id": "Hubungi kami",
+        "zh": "联系我们",
+        "ha": "Tuntuɓe mu",
+        "de": "Schreiben Sie uns",
+        "ru": "Написать нам",
+        "bn": "যোগাযোগ করুন",
+        "hi": "संपर्क करें"
+      },
+      "buttonUrl": "mailto:contact@rayhan.stream"
+    },
+    {
+      "id": "custom-template",
+      "v": 1,
+      "enabled": false,
+      "icon": "bell",
+      "maxShows": 1,
       "title": {
         "ar": "عنوان الإشعار",
         "en": "Notice title"
       },
       "body": {
-        "ar": "نص الإشعار هنا.",
-        "en": "Notice text here."
-      },
-      "buttonText": {
-        "ar": "اعرف أكثر",
-        "en": "Learn more"
-      },
-      "buttonUrl": "https://rayhan.stream",
-      "closeText": {
-        "ar": "إغلاق",
-        "en": "Close"
+        "ar": "اكتب هنا نص الإشعار.",
+        "en": "Write the notice text here."
       }
     }
   ]
