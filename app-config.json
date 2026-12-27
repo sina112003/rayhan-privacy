@@ -2,13 +2,13 @@
   "enabled": true,
   "hijriOffset": 0,
   "rate": {
-    "enabled": true,
+    "enabled": false,
     "maxShows": 2,
     "gapHours": 24,
     "forceId": ""
   },
   "facebook": {
-    "enabled": true,
+    "enabled": false,
     "maxShows": 2,
     "gapHours": 24,
     "forceId": ""
